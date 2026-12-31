@@ -3,7 +3,7 @@
 把"帮我比个价"变成一条**可审计的流水线**：Java 管状态、事务与权限，Python 管检索、抽取与打分，
 中间用 OpenFeign 下发 + HMAC 签名回调衔接，长任务全程 SSE 推送进度。
 
-> 定位：个人全栈项目，重点是把 Java 有状态编排、Python 取证执行、权限护栏与离线评测连成一条可复现的工程链路。
+> 定位：面向采购比价与供应商尽调场景的个人全栈项目，重点是把 Java 有状态编排、Python 取证执行、权限护栏与离线评测连成一条可复现的工程链路。
 
 ---
 
@@ -65,7 +65,6 @@ Python 是**无状态执行器**（给一份需求和一份候选名单，吐出
 ```
 procure-agent/
 ├── start.ps1 / start.bat          一键启动（Java + Python + 打开演示页）
-
 ├── java-backend/
 │   ├── settings.xml + .mvn/       项目内 Maven 仓库（不污染全局）
 │   └── src/main/java/com/phh/procure/
